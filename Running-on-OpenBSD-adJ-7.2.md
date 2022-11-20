@@ -17,4 +17,9 @@ LoadError: cannot load such file -- net/pop
 /var/www/bundler/ruby/3.1/gems/bootsnap-1.14.0/lib/bootsnap/load_path_cache/core_ext/kernel_require.rb:29:in `require'
 ```
 
-T
+After adding net-pop to Gemfile and running again:
+
+```
+LoadError: cannot load such file -- net/imap                                                                                                                    
+/var/www/bundler/ruby/3.1/gems/bootsnap-1.14.0/lib/bootsnap/load_path_cache/core_ext/kernel_require.rb:29:in `require'   
+```
